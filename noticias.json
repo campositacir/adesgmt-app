@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T03:58:28.227855+00:00",
+  "updated": "2026-11-28T18:17:09.674013+00:00",
   "items": [
     {
       "title": "Noticiário do Exército - Exército Brasileiro",
@@ -8,9 +8,15 @@
       "date": "2026-11-28"
     },
     {
-      "title": "Tag: MEDALHA EDUARDO GOMES APLICAÇÃO E ESTUDO - Força Aérea Brasileira",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckpsSFQ0OFNmWHBFXzVNby1vVVFQY1EwVmYyZGxZaGZtWVo1alJkZDJRaERZckQ0RDRwRy1LLTR2LUNkRk4yeks4ZnQ1ek1ackV2Q1YxbDlRdHQ5eDE4bC1TSktaMWpRSVZoaFhNSnZqSDUxeWpvRTQzOVZvb0plQ3BPZw?oc=5",
-      "source": "Força Aérea Brasileira",
+      "title": "Saudação aos novos Aspirantes a Oficial - Exército Brasileiro",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0JYSVNLMTNaR2JqTktiSW9TanFsdWc4a253bDhsWjkzOHNGVW0tY1VwT1ZJbkozZzZDSWpEQXBqRXRGaVZWUXZtODQydGpLbHlwLWRQQjFVckJDdXI3SjJyOTVOVkpMMzc0Z0dJM00yYThrV3JJOWhZTU4tM3pRT25mQlFzZ0p2WXVWLXRLTF8yUQ?oc=5",
+      "source": "Exército Brasileiro",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Marinha realiza Operação “RIBEIREX 2026” às margens do Rio Amazonas - Agência Marinha",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0NyT0dMRkpSRkdMQS0wOGFtQmNHaWJxemZCay1BYWdoVkRyLUZOTVRRSVBCQ1NwMmlLZTJTUF9Id1F2d1pDVTJYUlJDSzJON05DaFBBd0R1MURMeUJ4czNTczRhMUJiNm1CTWtlUW4tRmZyeDZiMlV4Y1ZjQThhaGl5RU1UYlNNdVBUWGRWU0xWMDlpWi1CcV96QVBtaWgwQ25qdXVpTlZPYmVqMV9lT3JQQ1p5dGF0QmFvLQ?oc=5",
+      "source": "Agência Marinha",
       "date": "2026-11-28"
     },
     {
@@ -20,10 +26,46 @@
       "date": "2026-11-28"
     },
     {
+      "title": "Tag: MEDALHA EDUARDO GOMES APLICAÇÃO E ESTUDO - Força Aérea Brasileira",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckpsSFQ0OFNmWHBFXzVNby1vVVFQY1EwVmYyZGxZaGZtWVo1alJkZDJRaERZckQ0RDRwRy1LLTR2LUNkRk4yeks4ZnQ1ek1ackV2Q1YxbDlRdHQ5eDE4bC1TSktaMWpRSVZoaFhNSnZqSDUxeWpvRTQzOVZvb0plQ3BPZw?oc=5",
+      "source": "Força Aérea Brasileira",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "A geopolítica da desconexão, por Reynaldo Aragon - Jornal GGN",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGltbTUtZ2hIZzVrWGZUNE56MFhyTmdwUTh0WEIwYUxtcDdjWG56dmhNWUJxVWhTZDJYU1JacndZRjZnLXJPQjNreHBUQnRxWFNiejVaZnV4M08zMk53TEYzUm1xNGJXOXljX0FMVm4teHQtRU5kd19SZHd3UnV3b3RadWQ1X3By?oc=5",
+      "source": "Jornal GGN",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "IA na defesa cibernética exige evidência antes de delegar decisões - DefesaNet",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0pYNEVFaXlHYVl5ZFVUbnRsV0lHR2xLTnpWM3gyZWYwZkVfUnMwNU8yM3JycjdjbHFHLV9fLXRtQ2NZYjVVQmtxSWxrdXdNTjRYdDFDeGV1TW1aelJPTWVGUVZuRGp5aFF5Q3p3aW5RM0VKbXk0aDB6aUVqb3paSF93bHIxcW5FSmJ0cWZ5NjJhVnJ5M3oybjRBQVJ3aEtmR2NZaXFXUQ?oc=5",
+      "source": "DefesaNet",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Hackers invadem plataforma de computação Cloud One, carro-chefe da Força Aérea dos EUA - Valor Econômico",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdjJTUUNNZEZhTjJtcEVMRzlzZGp2QmNFeTZCbXpVaWVNcVJuazdtbXpfbDZtQXpfWU1kWGZXM2ZJVlAzYUpTUkpObGRhdFcya2dab2w5cFQ5aExwOWY5RFVEbVdBUDdBTFVyV09scjNqc21hcWRTR2FPTHlHUlhJZlRFS0VfSThMdjNoSDVqUGNxSmxQOHZRd1BWd3FHd3VMRmNsWHRXTl9ERWg0QXhqSWZKWW1HSXA1Y1E2VVJGNkhIWUFwRXB4VUg1Qjdjb29Ub1HSAeABQVVfeXFMTnoyNzN0bHZoQWdud1BFMjc0NTNSbVVZRWhqR0R3djhFSG9JLTVyZHhidUxMNVFFamhJTzdYUThkeXVoMzBqcVVvZnJ0TnJDczJobjBQN3hYbmtFMVQ2Q09FYmZYYjFyQzVfTHpmVHVMbjhtdFRQMGN4WEltc2QtLVMyLVltRnd3U2Jnd3RQdERJX1JjYV9VRjI4YnNCUlRMSGU0WTlVVm9zUjNCdWRXbGZnQTdZZlpKT1B0TUVfYUFkZERUeFRvQjhyRXluSzUxa0ZFTzhiV2pJd1ZKVFExcGE?oc=5",
+      "source": "Valor Econômico",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Exército Português apresenta primeiro helicóptero UH-60L Black Hawk e novos Sistemas de Artilharia Antiaérea - Forças Terrestres",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLV9ZTVNET2xYSE5ZTWF4TjR6ZTllNTVDeFJ0clA0b0Y0OFV1d3g5UkVMNWdVSUZHaC1PU1k3ZkoyU3VhWW5Nck0tUlVFcDU1MmwxZXVJUFVac0szaks3Y0x6RWdHcE9GdzBua2x0SnlPOVAzYUpscmR4MUVZcmVSNVA0Y2kzeGhPYUwxbDJCYmM1M1hFa3NFVzZpUElHVDJKN2o0Z0Y1d0dsUDRBRlRndm55UTRGVlRwS3FkRWtaTi1ldzhsQUpPRFZvakxKU192cnJQZDV4UGpIeFVDa2c?oc=5",
+      "source": "Forças Terrestres",
+      "date": "2026-11-28"
+    },
+    {
       "title": "Rede pela Soberania Digital propõe grupo de transição ao governo Lula - Brasil 247",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVhRTzNrMVNzaHBQTnYyNXdsWWNTS3c5a0ZjVUxUUXNRMXh3a2U4MktVV0ZrbUY0ZjJPeHQ0YkJTU2lMSTRqbk14S09pNDlqNUJydy1vaXJYanNtaGd4MG9TZUFEUGdqTUVpbnhKTlFPWFpoZEJSbWtsdVFuXzM3MVFSN3k5ZnZmRHpJSlZpYkVPNU9LTGF6bFJSUDI4Zi13OGRmYjF3?oc=5",
       "source": "Brasil 247",
       "date": "2026-11-28"
+    },
+    {
+      "title": "Delegação do Paraguai visita a Escola Superior de Defesa - Diplomacia Business",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUVQNS1lR2hVbVk0QW9tYzB1UE9kbzZ3WU43MFNXQnp4YlZPbnE2ZlV2OUNRWTlaQnM4YzJjd2RvbzNpNjFVR0RVNUNlbE8zaDFRTFN2Z085YjAwZFQwYzdmeGNxTGR2azhUTUFhT0lHME96NndIa3QzbGQxV1dnZE9qWUprNmhZaUlpX2pyRTdSdWo5anBhaFJ1aHhjZW9D?oc=5",
+      "source": "Diplomacia Business",
+      "date": "2026-11-27"
     },
     {
       "title": "Saudação aos novos Sargentos - Exército Brasileiro",
@@ -44,20 +86,8 @@
       "date": "2026-11-27"
     },
     {
-      "title": "Marinha realiza Operação “RIBEIREX 2026” às margens do Rio Amazonas - Agência Marinha",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0NBUlRpV1BiandDdWF2VlBrMU9WdzBEamdhdDdoSl9NclpQM2RPRC05elBRLXIzTUx5NW5UOV9INUNXTHp2cFlES1FRa0JqT2R5eWF3SmFpVFJscmJQeWVjWVRWX2JRaExocUhOUk9HR0RpSkx4SW9SNjhnQkV6aXlVWFZRdGpTZHVoeVBHUllwekpyckI5UDU2LTAtWlZSbFJDWjhCeEFRZHB3WmRB?oc=5",
-      "source": "Agência Marinha",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "Tag: 1/15GAV - Força Aérea Brasileira",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE45VFA4UjhEUi05UGFBZ21uM1hPWDlfQnZPMU4yV0JZYXR6cDFsaFJIbnBqbF9OY3BxMS1ZcE9zX3k5ZkU2bUVKck8zZ0cyQjB1cHBfT0FvZw?oc=5",
-      "source": "Força Aérea Brasileira",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "Tag: T-27 MODERNIZADO - Força Aérea Brasileira",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YdElwa3JGZ0d3V3pDWUQ4T2h0d1N1QmlxUlpHYVBKaTV0cVlDNWRFdTRnaVNWc1hPcGdzTUZaUktuc1F6U1JvWE1JTWpreHlLUXB2eDZrSjFicEM1N2poLW8yaw?oc=5",
+      "title": "Tag: F-5M TIGER - Força Aérea Brasileira",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xa0NvckRLSnB3Y2pUNDV6Vkh1Tzd5Ni1FLVJEOEREX3lqbmlubTA2S2I4WklQUi0tanpGQ3ZYTm9seFlTT250WHJ1Q2lQRFpya1ZtZ1FVVjFEVDQ?oc=5",
       "source": "Força Aérea Brasileira",
       "date": "2026-11-27"
     },
@@ -68,26 +98,8 @@
       "date": "2026-11-27"
     },
     {
-      "title": "EPCAR recebe visita de estudantes de curso idealizado por alunos do ITA - Força Aérea Brasileira",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVJ0S3BDbWVVbTZDS0p0eVlxeTdTeGRHcDJ2UFZZazBzQ2N4ZHVucV9haXFyZWpTVi00RXpaRU5EZGxzRV9HYk1XVU12M1FpXy1UWnVkVUYwM2FkY2VwMm54elJuemtkaTluVElzdWJyS0k0cUg2N1JyMFJJcHlwenlyRlFCanZCNUxQMkw0eGY4N284Q215M0V6Ql91TWFIN3J2aFZMOXQ2Y1ZtQjJpTEdzU09XY1hDY1UzbVR2SzloN2thOGVOX3J1VWc?oc=5",
-      "source": "Força Aérea Brasileira",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "Tag: OS SETE SAMURAIS - Força Aérea Brasileira",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GSHZ6Wm1fLW5keDE4NFc4Z1Mta09HSV9FVEZ1V2Q2QXNnTmpvVGFJbkZyWEY4d1JRb2U1WTRVblIzcS1XVWJVUkVwWEEtSThVTnZzYVJISXFnNFZSNXZ1WVAtaw?oc=5",
-      "source": "Força Aérea Brasileira",
-      "date": "2026-11-27"
-    },
-    {
       "title": "Esquadrão Pampa celebra 50 anos de operação do F-5 em Canoas (RS) - Força Aérea Brasileira",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWjRFSXZuM01lOGxtUm5mMkFSX0VvUFVCaVpCcmVWZDJ5Y2V0UU1uSGVvSF9DdzVCNmt3aks2cmFJT0xNWjBWbG5pajBIcEp0Vld3VlBiQkUzZW13SEVZSlU3MmdzLW9RM2ZvTUtHeVNzeHVQYVc5bGs5ZjJQR21hZUw3eFN2enEyR1JrU0dHeU9yZ1NJdDczQlI1NHhkc25UNlVRbm40a2RhQkJ0SmtfQm9OVWoyM21xT081VE13bHBHQQ?oc=5",
-      "source": "Força Aérea Brasileira",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "Tag: ESPECIALISTAS DE AERONÁUTICA - Força Aérea Brasileira",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wUG52bVlHMjQyU29Pb2w5WGdwalJnb0pmQWRMWG82RHFZMXVlX1BINFNlMGJtN1Uyay1OWi0wbWJSMzk5R21sdzUwSGtWMEc5M29Zc1dFZW1rVlBWR0gtN1pVQ0hBNVFwbV9fSm8xYTVheHM?oc=5",
       "source": "Força Aérea Brasileira",
       "date": "2026-11-27"
     },
@@ -104,8 +116,14 @@
       "date": "2026-11-27"
     },
     {
-      "title": "Notícias – Página: 62 - Força Aérea Brasileira",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5empPN3laYU5LTnQ0TUpUd3loWm9KT3lFMy00TE9kM3kzcjhoVlpxcXpnYXZiVC15VTI2U0xOLWFIdkxQYkE1VUZtWlVpLVRMWTNSWEhnM3cxOTVQTnZjQVl3NUVablIwQ3ZaRg?oc=5",
+      "title": "Tag: ESTUDANTES - Força Aérea Brasileira",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nNEo4YTlhbVFlalNlV2UtNzU3dVp6ZkFwR09FR1FidGNuSjJYYWEzZDlibjNmWUZBeGJETWNjRjg5VHBhdEJWMGd2Q0ZWWEhENk1veV9YYmpmYXc?oc=5",
+      "source": "Força Aérea Brasileira",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "Tag: NAÇÕES AMIGAS - Força Aérea Brasileira",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nY3MzcFZLTXpHWVhlMmhPREVhX05hOUlGZVV2LURTRENUZ0luZXBTbXBTRkU4QjFORjZpNlBpVXQwSExkS1VjNjM4RDlnSVRpYW80ZlhLRXd6d19JOFRVYlhB?oc=5",
       "source": "Força Aérea Brasileira",
       "date": "2026-11-27"
     },
@@ -116,33 +134,15 @@
       "date": "2026-11-27"
     },
     {
-      "title": "Alto-Comando da Aeronáutica prestigia lançamento de livro que homenageia Oficial-General da FAB - Força Aérea Brasileira",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR3B3LXJIN1BkTkdwZFU5UFFsN2dGMXlIMDE4RGltTjVMVG9kNGk2RUgwZXVTVUh5U2ljeG5hbFlkUXo4bFY5TUJUdi1Vc2tENGpqZWwzNU9HWktkRVdpQjFEZDlEN0VaTU94TV81VUtscjd1STZRQkZUX3VHaHpFXzNYTTk3MzJFamg4VmVXMi1VMGgzWFlBYjNsNWdJT2V3ckZ5cTFuRVVld3VKenljNEtVZ0h0SjFUZmh5NFI3U3Z5MHk0Y3hOcjBDeWRGOXBkd0lwX1hHWEZHNnI0bXFOdEdNWF85cm1ydzBEQg?oc=5",
+      "title": "EPCAR recebe visita de estudantes de curso idealizado por alunos do ITA - Força Aérea Brasileira",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWVJ0S3BDbWVVbTZDS0p0eVlxeTdTeGRHcDJ2UFZZazBzQ2N4ZHVucV9haXFyZWpTVi00RXpaRU5EZGxzRV9HYk1XVU12M1FpXy1UWnVkVUYwM2FkY2VwMm54elJuemtkaTluVElzdWJyS0k0cUg2N1JyMFJJcHlwenlyRlFCanZCNUxQMkw0eGY4N284Q215M0V6Ql91TWFIN3J2aFZMOXQ2Y1ZtQjJpTEdzU09XY1hDY1UzbVR2SzloN2thOGVOX3J1VWc?oc=5",
       "source": "Força Aérea Brasileira",
       "date": "2026-11-27"
     },
     {
-      "title": "Embraer e Exército Brasileiro concluem desenvolvimento e validação operacional do radar SABER M200 Vigilante - Forças Terrestres",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT0pMSURfWkRXWEpzQnk1M1BxX2lUUXQwQ1FNUDh5aURZNzF0aVVBZVMwWVR3R0dnWUMzSHc1amtZWmJiaGIxSDRzQ05VdnNZbk43V2c4cEE3N3JqaTJKMWwtVEc5cm9BbXR4bG1NclBxQ0RxY2tkV0pOV1BFblVVS0xnRFNtV0IzRDJGMG13aXkzOVZ1S05WTzhSVG5BMC1uOTFubFlwUDBWOTNUcWhBR1REeTlJZ3hlVjkzMWs4eHBlVGJOS3Y0aG82ajZUOHZQMXR6QWY2LWphR3FlaHc?oc=5",
-      "source": "Forças Terrestres",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "A geopolítica da Black Friday: quando uma tradição cultural alheia se torna 'soft power' internacional - Terra",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNVUMwTXFNWUxSV2VLS3M5VmtabUVhTWxtTlJlQWhOLXlDLUlMeGFER0M0RUJkSTdydExFczJHS1h4dVlfSkpOeGhyRUN2MkszMlZWOWZySWJtWW1OZV9sajB6a0tRUlFGd2ppOEtROG9rR0hsX2laWGlOLWIxOFZEOVpORG9KLU0weEVXc0NYaG41WFRmMHNtQU9yNFNJbTIzbFQ4WGlZbWJwRHlQbTdoMFBiSGE3ZzBjWXl1NVY4NnZMQzVIckpfZDZVX1R1d0lYclQ5bHg0RTBkWUZ3Z0JRbG5BUnpuQzNjTDB3ZmdOV1RRdEMyQkZ3T2JNTXRvdzNmdW4wdF92eWJHQ2NoOVZ4M2RTMnlBNHl5X0xXZEtB?oc=5",
-      "source": "Terra",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "Helicópteros H145M fabricados na Helibras são uma opção para as Forças Armadas Brasileiras - Defesa Aérea & Naval",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUUN4dVFPSHNxblA4OEFfaE5WblRqTktRMWhiZURXVjdWdjFGbXlnOE42ZVJxejFVUkRjM1RfZHRaaUFSWFJ2MnU5ZVNKcUF1aFR3cTIzZVFIWDJBd3RkUzdLOEJGNlprcjVoQ3VRUGNKeUphNHhkYkN3RjNSMnN1ODVhMmkxbVpNUFlZUl9kSENKN3JSd1lFTllrNDBWa3BXTEEwM3RtMXJRZ3JCbjJUVmZITEkzaUs5LUpRVUh0MFk0bVMtU3FhbHZRR1NfZm_SAdQBQVVfeXFMT053azBqdEoxVzRYUXNITkNqcEl1NXF0Qy05N25XaGFpM1lKNkdRWm1YYmVwdXNvQktCSFBuLUdhM09Lck9BaG15Z1c2SFRoSEFmYTVSNnRyRlNDb2JzWEtGUUtKclVUTXh1Y3JJTi16UExwYmh1ZzZac3VJQnZBeDdZWWI0NDkwcnhHQXF2OGd0S1pOd2hXcGdWT3hESG1tQmpndDZOLTRZZ3NaT005UlhfYXFwZTJFc0ZKRDd0YWt1emxRQlBjbmxxNzBHbHpHUDZ6TFQ?oc=5",
-      "source": "Defesa Aérea & Naval",
-      "date": "2026-11-27"
-    },
-    {
-      "title": "A geopolítica da desconexão: o novo front do cerco americano ao Brasil – Reynaldo José Aragon Gonçalves - Brasil 247",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaTBMcDVjNmZMYmYwYkxDcEcyVkg0OGs4X0dCSWRaclctMktfc2xveWxYWTZZYUJCdTJlV1pibkU5a2ZfcHhvblJIOV9SbTFnYUtnVkN5eHpfV0FYRVRnU2Y4Q0NsbXlGam50dl9Sb2tEUVZHbVF5ME9XNkU5aEtjeWZOOW5Wdk5zSjdmblB2MlhIY21PY2t2c2ZfdFdyY05aUDFB?oc=5",
-      "source": "Brasil 247",
+      "title": "Alto-Comando da Aeronáutica prestigia lançamento de livro que homenageia Oficial-General da FAB - Força Aérea Brasileira",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR3B3LXJIN1BkTkdwZFU5UFFsN2dGMXlIMDE4RGltTjVMVG9kNGk2RUgwZXVTVUh5U2ljeG5hbFlkUXo4bFY5TUJUdi1Vc2tENGpqZWwzNU9HWktkRVdpQjFEZDlEN0VaTU94TV81VUtscjd1STZRQkZUX3VHaHpFXzNYTTk3MzJFamg4VmVXMi1VMGgzWFlBYjNsNWdJT2V3ckZ5cTFuRVVld3VKenljNEtVZ0h0SjFUZmh5NFI3U3Z5MHk0Y3hOcjBDeWRGOXBkd0lwX1hHWEZHNnI0bXFOdEdNWF85cm1ydzBEQg?oc=5",
+      "source": "Força Aérea Brasileira",
       "date": "2026-11-27"
     }
   ]
