@@ -7,18 +7,18 @@
 
 @media (max-width: 767px) {
   .home { padding-top: clamp(10px, 2svh, 18px); }
-  .crest { width: clamp(80px, 15svh, 138px); }
+  .crest { width: clamp(88px, 17svh, 156px); }
   .home h1 { font-size: clamp(26px, 4.6svh, 40px); margin-top: 6px; }
   .org { font-size: clamp(10px, 1.55svh, 12px); }
   .region { font-size: clamp(12px, 1.95svh, 16px); margin-top: 4px; }
   .gold-stroke { height: 5px; flex-shrink: 0; margin: 5px auto 8px; }
   .install-app { min-height: 44px; margin-bottom: 8px; padding: 7px 12px; font-size: 16px; }
-  .menu { gap: 7px 9px; }
+  .menu { flex: 1; grid-auto-rows: minmax(auto, 1fr); gap: 8px 9px; }
   .tile { min-height: clamp(57px, 10.5svh, 94px); padding: 5px 2px; font-size: clamp(14px, 2.3svh, 19px); }
-  .tile svg { width: clamp(25px, 4.5svh, 39px); height: clamp(25px, 4.5svh, 39px); }
+  .tile svg { width: clamp(27px, 5svh, 43px); height: clamp(27px, 5svh, 43px); }
   .landscape { margin-top: 8px; }
   .landscape img { max-height: 14svh; object-fit: contain; }
-  .motto { padding: 6px 4px 8px; font-size: 12px; }
+  .motto { padding: 8px 4px max(14px, env(safe-area-inset-bottom)); font-size: 13px; }
 }
 </style><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
