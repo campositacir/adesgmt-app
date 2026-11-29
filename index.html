@@ -4,6 +4,22 @@
 
 /* Instalação do app */
 .install-app{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:49px;flex-shrink:0;margin:0 0 13px;border:1px solid #fff0a0;border-radius:13px;background:linear-gradient(135deg,#fff1a1,#e7b73c 60%,#d49a1c);color:#08234e;font-size:18px;font-weight:800;box-shadow:0 3px 10px #0004;padding:12px 16px}.install-app:hover{filter:brightness(1.05)}.install-app:focus-visible,.install-dialog button:focus-visible,.install-dialog a:focus-visible{outline:3px solid #27cfff;outline-offset:3px}.install-app[hidden]{display:none}.install-dialog{width:min(92vw,390px);border:1px solid #e6c465;border-radius:20px;padding:25px;background:#08234e;color:#fff;box-shadow:0 16px 70px #0009}.install-dialog::backdrop{background:#000b}.install-dialog h2{font-size:23px;margin:0 0 15px}.install-dialog p{line-height:1.6;font-size:17px;margin:12px 0 20px}.install-actions{display:flex;flex-direction:column;gap:10px}.install-actions button,.install-actions a{display:block;width:100%;text-align:center;border:1px solid #e4bc56;border-radius:10px;padding:13px 10px;background:#edc556;color:#08234e;font-weight:700;font-size:16px}.install-actions [hidden]{display:none}.install-actions .close-install{color:#fff;background:transparent;border-color:#8195b3}.install-help-status{font-size:14px!important;color:#f7dc89;margin-bottom:0!important}.install-help-status:empty{display:none}@media(display-mode:standalone),(display-mode:fullscreen){.install-app{display:none}}
+
+@media (max-width: 767px) {
+  .home { padding-top: clamp(10px, 2svh, 18px); }
+  .crest { width: clamp(80px, 15svh, 138px); }
+  .home h1 { font-size: clamp(26px, 4.6svh, 40px); margin-top: 6px; }
+  .org { font-size: clamp(10px, 1.55svh, 12px); }
+  .region { font-size: clamp(12px, 1.95svh, 16px); margin-top: 4px; }
+  .gold-stroke { height: 5px; flex-shrink: 0; margin: 5px auto 8px; }
+  .install-app { min-height: 44px; margin-bottom: 8px; padding: 7px 12px; font-size: 16px; }
+  .menu { gap: 7px 9px; }
+  .tile { min-height: clamp(57px, 10.5svh, 94px); padding: 5px 2px; font-size: clamp(14px, 2.3svh, 19px); }
+  .tile svg { width: clamp(25px, 4.5svh, 39px); height: clamp(25px, 4.5svh, 39px); }
+  .landscape { margin-top: 8px; }
+  .landscape img { max-height: 14svh; object-fit: contain; }
+  .motto { padding: 6px 4px 8px; font-size: 12px; }
+}
 </style><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
 window.OneSignalDeferred = window.OneSignalDeferred || [];
